@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+**/.vs/
+**/local.settings.json
+.env
+.env.*
+*.pfx
+*.key
